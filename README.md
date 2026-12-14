@@ -1,5 +1,5 @@
 # Trig Reflex v1.0
-
+https://hc330jin.github.io/Trig-Reflex/
 手機直向優先的三角函數練習遊戲。原生 HTML/CSS/JavaScript，不需安裝套件，不使用 PWA。
 
 ## 本機執行
